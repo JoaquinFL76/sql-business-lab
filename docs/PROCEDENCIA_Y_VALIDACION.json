@@ -1,0 +1,103 @@
+{
+  "fecha_revision": "2026-12-06",
+  "fuente": "Cuaderno académico local de la práctica SQL sobre Chinook",
+  "sha256_cuaderno_original": "124d70b8d88586377d52eb8b65d712c35732cbfae832a7aa8d2301da8e60c303",
+  "seleccion": "Consultas de lectura extraídas del cuaderno; no se publica el cuaderno íntegro",
+  "consultas": [
+    {
+      "archivo": "queries/basic_selects.sql",
+      "celda_original": 6,
+      "sql_sha256": "27b148efde3589864ef1ba837d285039ffa9612bf7f7a89458d18632ed18bd64"
+    },
+    {
+      "archivo": "queries/basic_selects.sql",
+      "celda_original": 7,
+      "sql_sha256": "35cf43eee2f6f39ab3f15530837b8d95c4c7cbf84466311fe9008d2b59b42c77"
+    },
+    {
+      "archivo": "queries/basic_selects.sql",
+      "celda_original": 8,
+      "sql_sha256": "d9d4901d06c52f9bcd0c9c0c22ba872643f0466bae3170b3f117c50199605333"
+    },
+    {
+      "archivo": "queries/basic_selects.sql",
+      "celda_original": 13,
+      "sql_sha256": "53a7803615f86b7fcd02e8026d437b0d3a4446af1738e556864bec790ca91757"
+    },
+    {
+      "archivo": "queries/basic_selects.sql",
+      "celda_original": 14,
+      "sql_sha256": "8bed73157aa9f06bfae7735f5d300a267197083c2e3212138f172db85f99de05"
+    },
+    {
+      "archivo": "queries/basic_selects.sql",
+      "celda_original": 18,
+      "sql_sha256": "57fb95968b44ae3af98aba8af8e7671a07a83d698abfb4a9bf9c7c114e3fc7a1"
+    },
+    {
+      "archivo": "queries/basic_selects.sql",
+      "celda_original": 22,
+      "sql_sha256": "3861704b3ff1819d9e8ec976646cdce25b06b0360be15dc5635768f516fbdaa2"
+    },
+    {
+      "archivo": "queries/basic_selects.sql",
+      "celda_original": 34,
+      "sql_sha256": "158f0ed08048ea5519b67c6739b0d4e1c528e5a1b9db589e06231ba6b446b106"
+    },
+    {
+      "archivo": "queries/aggregations.sql",
+      "celda_original": 25,
+      "sql_sha256": "e713c337246e00ab3ba84f42ddde27300abea237ea97c769102824abe33d2d6f"
+    },
+    {
+      "archivo": "queries/aggregations.sql",
+      "celda_original": 30,
+      "sql_sha256": "b49d0873b0e3cab50539817cc6e33ab4d4860441a0b02b14c43cd8609f7929e1"
+    },
+    {
+      "archivo": "queries/aggregations.sql",
+      "celda_original": 33,
+      "sql_sha256": "de16a7cb745d6a4c8b1d15b1a8791184f419e6ae039ec0ff4edb7f41558a44cf"
+    },
+    {
+      "archivo": "queries/aggregations.sql",
+      "celda_original": 33,
+      "sql_sha256": "acda25da7970a7581005f5d9c823397d7ce03487cb40ac5f914a88629c699493"
+    },
+    {
+      "archivo": "queries/joins.sql",
+      "celda_original": 32,
+      "sql_sha256": "c83fc32f65a4d979d51cab092a1e38d979bda17044f04ae1441e3e0b9abc2dc4"
+    },
+    {
+      "archivo": "queries/joins.sql",
+      "celda_original": 53,
+      "sql_sha256": "71467d300087c05dbcedf40ef20b4797247fc7d006ecb85c8148795d559af7ec"
+    },
+    {
+      "archivo": "queries/joins.sql",
+      "celda_original": 54,
+      "sql_sha256": "0d3def6e536ad9e09e7fee4553c9e01b48ca494144daabf567e3818b5fdeff25"
+    },
+    {
+      "archivo": "queries/business_questions.sql",
+      "celda_original": 36,
+      "sql_sha256": "e845a3ac12362f4fad43722b9fe597456772b547bc4f489acbfe95113f64fa75"
+    },
+    {
+      "archivo": "queries/business_questions.sql",
+      "celda_original": 37,
+      "sql_sha256": "f516327ccfaba7ec7ed5028e1b6b6233b4af5716a6408c41b384f55279e5538b"
+    },
+    {
+      "archivo": "queries/business_questions.sql",
+      "celda_original": 55,
+      "sql_sha256": "fc9a43f79bcdd40c4682bec1e52e9c06f2a51d99eccbd40bf4c2e19ea1130427"
+    }
+  ],
+  "validacion": {
+    "consultas_comprobadas": 18,
+    "metodo": "Ejecución en SQLite sobre esquema vacío compatible con las columnas utilizadas",
+    "limite": "No verifica resultados numéricos ni una ejecución completa con datos de Chinook."
+  }
+}
